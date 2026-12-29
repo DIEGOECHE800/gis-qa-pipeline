@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::4326" } },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "lote_id": "LOTE_TEST_01", "cultivo": "Soja", "dosis_kg_ha": 120.5 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-61.62, -33.99], [-61.61, -33.99], [-61.61, -33.98], [-61.62, -33.98], [-61.62, -33.99]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "lote_id": "LOTE_TEST_02", "cultivo": "Maiz", "dosis_kg_ha": -15.0 },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-61.60, -33.99], [-61.59, -33.99], [-61.59, -33.98], [-61.60, -33.98], [-61.60, -33.99]]]
+      }
+    }
+  ]
+}
