@@ -13,4 +13,4 @@ Pipeline ligero en Python para aplicar verificación y validación (QA) sobre ca
 
 ```bash
 pip install -r requirements.txt
-python src/validate_layers.py --input data/sample_lotes.geojson --out reports/qa_report.json
+python src/validate_layers.py --input datos/sample_lotes.geojson --out reports/qa_report.json
