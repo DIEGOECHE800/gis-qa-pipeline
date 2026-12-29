@@ -1,0 +1,8 @@
+{
+  "file": "sample_lotes.geojson",
+  "total_features": 2,
+  "status": "FAIL",
+  "issues": [
+    "Valores fuera de rango en 'dosis_kg_ha' (1 registros): ['LOTE_TEST_02']"
+  ]
+}
