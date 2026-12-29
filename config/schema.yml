@@ -1,0 +1,10 @@
+expected_epsg: 4326
+required_columns:
+  - lote_id
+  - cultivo
+  - dosis_kg_ha
+
+numeric_ranges:
+  dosis_kg_ha:
+    min: 0
+    max: 500
